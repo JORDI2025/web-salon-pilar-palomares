@@ -14,7 +14,7 @@ Esta skill define el procedimiento exacto, repetitivo y autónomo para actualiza
 
 ## 1. Mapa del Entorno y Reglas Críticas (Windows + Google Drive)
 
-- **Repositorio activo**: `g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\COPIA_WEB_PILAR_25-10-26`
+- **Repositorio activo**: `g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\web-salon-pilar-palomares`
 - **Remoto GitHub / Despliegue**: `https://github.com/JORDI2025/web-salon-pilar-palomares.git` (rama `main` → auto-deploy en **Vercel**).
 - **URL en producción**: `https://salonpilarpalomares.com/calendario-biodinamico`
 
@@ -72,7 +72,7 @@ Ajustar `$mes`, `$mesNum`, `$año` y los IDs de `.user_uploaded` (o carpeta fuen
 $mes = "enero"       # en minúsculas
 $mesNum = "01"       # 01..12
 $año = "2027"
-$repo = "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\COPIA_WEB_PILAR_25-10-26"
+$repo = "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\web-salon-pilar-palomares"
 $calDir = Join-Path $repo "CALENDARIO $($mes.ToUpper())"
 $pubImg = Join-Path $repo "public\images"
 New-Item -ItemType Directory -Force -Path $calDir, $pubImg | Out-Null
@@ -182,14 +182,14 @@ Actualizar los 4 archivos de idioma (`es.json`, `en.json`, `de.json`, `fr.json`)
 
 Validar siempre los 4 JSON antes de compilar:
 ```powershell
-python -c "import json, glob; files = glob.glob(r'g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\COPIA_WEB_PILAR_25-10-26\src\locales\calendario-biodinamico\*.json'); [json.load(open(f, encoding='utf-8')) for f in files]; print('JSON OK:', len(files))"
+python -c "import json, glob; files = glob.glob(r'g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\web-salon-pilar-palomares\src\locales\calendario-biodinamico\*.json'); [json.load(open(f, encoding='utf-8')) for f in files]; print('JSON OK:', len(files))"
 ```
 
 ---
 
 ## 5. Componente React (`src/pages/CalendarioBiodinamico.jsx`)
 
-Actualizar en [CalendarioBiodinamico.jsx](file:///g:/Mi%20unidad/PELU/06_Desarrollo_Web/Backups_Web/COPIA_WEB_PILAR_25-10-26/src/pages/CalendarioBiodinamico.jsx):
+Actualizar en [CalendarioBiodinamico.jsx](file:///g:/Mi%20unidad/PELU/06_Desarrollo_Web/Backups_Web/web-salon-pilar-palomares/src/pages/CalendarioBiodinamico.jsx):
 1. `<SEO>`: `keywords` y `schemaData.name` / `schemaData.description` con `[Mes] [Año]`.
 2. ID/clases de sección y GSAP (`#[mes]-details`, `.[mes]-container`, `.[mes]-section-reveal`).
 3. Botón de descarga del PDF:
@@ -214,7 +214,7 @@ Actualizar en [CalendarioBiodinamico.jsx](file:///g:/Mi%20unidad/PELU/06_Desarro
 Ejecutar siempre en una carpeta temporal en `C:\` (por ejemplo `$env:TEMP\pilar-build`) para evitar corrupción de `node_modules` en Google Drive:
 
 ```powershell
-$srcRepo = "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\COPIA_WEB_PILAR_25-10-26"
+$srcRepo = "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\web-salon-pilar-palomares"
 $tmp = Join-Path $env:TEMP "pilar-build"
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force -Path $tmp | Out-Null
@@ -243,7 +243,7 @@ Después de `npm run build` (`vite build && node scripts/prerender.js && node sc
 1. Si existe un `.git/index.lock` obsoleto de copias de Drive (y `Get-Process git` está vacío), eliminarlo.
 2. Subir únicamente los cambios del calendario (sin arrastrar archivos no relacionados sin trackear):
    ```powershell
-   Set-Location "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\COPIA_WEB_PILAR_25-10-26"
+   Set-Location "g:\Mi unidad\PELU\06_Desarrollo_Web\Backups_Web\web-salon-pilar-palomares"
    git add "CALENDARIO [MES]/" src/ public/
    git commit -m "feat(calendario): actualizar a [Mes] [Año] con imagenes y PDF oficial"
    git push origin main
