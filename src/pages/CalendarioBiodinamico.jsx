@@ -40,8 +40,8 @@ const CalendarioBiodinamico = () => {
                 { opacity: 1, scale: 1, y: 0, filter: 'blur(0px)', duration: 2, ease: 'expo.out', stagger: 0.3 }
             );
 
-            // November sections reveal
-            gsap.fromTo('.november-section-reveal',
+            // December sections reveal
+            gsap.fromTo('.december-section-reveal',
                 { opacity: 0, y: 40, filter: 'blur(6px)' },
                 { 
                     opacity: 1, 
@@ -51,7 +51,7 @@ const CalendarioBiodinamico = () => {
                     stagger: 0.3, 
                     ease: 'power3.out',
                     scrollTrigger: {
-                        trigger: '.november-container',
+                        trigger: '.december-container',
                         start: 'top 80%',
                     }
                 }
@@ -81,8 +81,8 @@ const CalendarioBiodinamico = () => {
                 canonical="/calendario-biodinamico"
                 description={t('seo.description')}
                 keywords={[
-                    "calendario biodinamico capilar noviembre 2026",
-                    "calendario lunar cortar pelo malaga noviembre",
+                    "calendario biodinamico capilar diciembre 2026",
+                    "calendario lunar cortar pelo malaga diciembre",
                     "fases lunares cabello secretos del agua",
                     "belleza biodinamica torre de benagalbon",
                     "estetica natural rincon de la victoria",
@@ -91,8 +91,8 @@ const CalendarioBiodinamico = () => {
                 schemaData={{
                     "@context": "https://schema.org",
                     "@type": "WebPage",
-                    "name": "Calendario Biodinámico Lunar y Capilar Noviembre 2026 - Salón Pilar Palomares",
-                    "description": "Aprende a cuidar y cortar tu cabello siguiendo los ciclos lunares y ritmos biodinámicos naturales en Noviembre 2026 con el Salón Pilar Palomares en Torre de Benagalbón, Málaga.",
+                    "name": "Calendario Biodinámico Lunar y Capilar Diciembre 2026 - Salón Pilar Palomares",
+                    "description": "Aprende a cuidar y cortar tu cabello siguiendo los ciclos lunares y ritmos biodinámicos naturales en Diciembre 2026 con el Salón Pilar Palomares en Torre de Benagalbón, Málaga.",
                     "url": "https://salonpilarpalomares.com/calendario-biodinamico"
                 }}
             />
@@ -200,8 +200,8 @@ const CalendarioBiodinamico = () => {
                 </div>
             </section>
 
-            {/* ═══════════════ DETALLES DEL CALENDARIO DE NOVIEMBRE ═══════════════ */}
-            <div ref={detailsRef} id="noviembre-details" className="november-container bg-offwhite bg-noise relative">
+            {/* ═══════════════ DETALLES DEL CALENDARIO DE DICIEMBRE ═══════════════ */}
+            <div ref={detailsRef} id="diciembre-details" className="december-container bg-offwhite bg-noise relative">
                 <div className="absolute inset-0 bg-[url('/images/textures/paper-grain.webp')] opacity-10 pointer-events-none"></div>
                 <div className="text-center pt-16 pb-6 relative z-10">
                     <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-serif uppercase tracking-tight text-chocolate leading-[1.1] mb-4">
@@ -212,16 +212,16 @@ const CalendarioBiodinamico = () => {
                     </p>
                 </div>
 
-                {/* SECCIÓN INTRO CALENDARIO DE NOVIEMBRE */}
+                {/* SECCIÓN INTRO CALENDARIO DE DICIEMBRE */}
                 <section className="pb-16 px-6 lg:px-20 relative overflow-hidden z-10">
                     <div className="max-w-7xl mx-auto">
                         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                             {/* Portada - Double Bezel Wrapper */}
-                            <div className="reveal w-full max-w-md mx-auto lg:max-w-none">
-                                <div className="double-bezel-wrapper aspect-[3/4] relative z-10">
+                            <div className="reveal w-full max-w-sm mx-auto">
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
                                     <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
                                         <img 
-                                            src="/images/calendario-cosmos-noviembre-portada-pilar-palomares.webp"
+                                            src="/images/calendario-cosmos-diciembre-portada-pilar-palomares.webp"
                                             alt={t('agosto.imgAlt1')}
                                             className="w-full h-full object-cover"
                                         />
@@ -248,8 +248,8 @@ const CalendarioBiodinamico = () => {
                                 </p>
                                 
                                 <Button 
-                                    href="/calendario-biodinamico-noviembre-2026.pdf"
-                                    download="11_CB_NOVIEMBRE-2026_LOW.pdf"
+                                    href="/calendario-biodinamico-diciembre-2026.pdf"
+                                    download="12_CB_DICIEMBRE-2026_LOW.pdf"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     variant="primary"
@@ -262,15 +262,15 @@ const CalendarioBiodinamico = () => {
                 </section>
 
                 {/* 01 · Haircare / Cabello */}
-                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden november-section-reveal">
+                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden december-section-reveal">
                     <div className="max-w-7xl mx-auto">
                         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                             {/* Imagen Cabello (Derecha en PC) */}
-                            <div className="w-full max-w-md mx-auto lg:max-w-none lg:order-2 order-1">
-                                <div className="double-bezel-wrapper aspect-[3/4] relative z-10">
+                            <div className="w-full max-w-sm mx-auto lg:order-2 order-1">
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
                                     <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
                                         <img 
-                                            src="/images/calendario-cosmos-noviembre-cabello-pilar-palomares.webp"
+                                            src="/images/calendario-cosmos-diciembre-cabello-pilar-palomares.webp"
                                             alt={t('corte.imgAlt')}
                                             className="w-full h-full object-cover"
                                         />
@@ -324,7 +324,7 @@ const CalendarioBiodinamico = () => {
                 </section>
 
                 {/* 02 · Coloración */}
-                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden november-section-reveal">
+                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden december-section-reveal">
                     <div className="max-w-7xl mx-auto">
                         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                             {/* Contenido Color (Derecha en PC) */}
@@ -362,11 +362,11 @@ const CalendarioBiodinamico = () => {
                             </div>
 
                             {/* Imagen Color (Izquierda en PC) */}
-                            <div className="w-full max-w-md mx-auto lg:max-w-none">
-                                <div className="double-bezel-wrapper aspect-[3/4] relative z-10">
+                            <div className="w-full max-w-sm mx-auto">
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
                                     <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
                                         <img 
-                                            src="/images/calendario-cosmos-noviembre-color-pilar-palomares.webp"
+                                            src="/images/calendario-cosmos-diciembre-color-pilar-palomares.webp"
                                             alt={t('color.imgAlt')}
                                             className="w-full h-full object-cover"
                                         />
@@ -378,16 +378,16 @@ const CalendarioBiodinamico = () => {
                     </div>
                 </section>
 
-                {/* 03 · Piel / Depilación */}
-                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden november-section-reveal">
+                {/* 03 · Piel / Cuidado de la piel */}
+                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden december-section-reveal">
                     <div className="max-w-7xl mx-auto">
                         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                             {/* Imagen Piel (Derecha en PC) */}
-                            <div className="w-full max-w-md mx-auto lg:max-w-none lg:order-2 order-1">
-                                <div className="double-bezel-wrapper aspect-[3/4] relative z-10">
+                            <div className="w-full max-w-sm mx-auto lg:order-2 order-1">
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
                                     <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
                                         <img 
-                                            src="/images/calendario-cosmos-noviembre-piel-pilar-palomares.webp"
+                                            src="/images/calendario-cosmos-diciembre-piel-pilar-palomares.webp"
                                             alt={t('depil.imgAlt')}
                                             className="w-full h-full object-cover"
                                         />
@@ -408,6 +408,12 @@ const CalendarioBiodinamico = () => {
                                 {/* Listado de Fechas */}
                                 <div className="space-y-6">
                                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 py-4 border-b border-chocolate/5 items-start">
+                                        <span className="text-sm font-bold text-accent-aqua font-sans min-w-[170px] shrink-0">{t('depil.labelAsc')}</span>
+                                        <p className="text-base text-chocolate/80 normal-case leading-relaxed">
+                                            {t('depil.dAsc')}
+                                        </p>
+                                    </div>
+                                    <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 py-4 border-b border-chocolate/5 items-start">
                                         <span className="text-sm font-bold text-accent-aqua font-sans min-w-[170px] shrink-0">{t('depil.label18_20')}</span>
                                         <p className="text-base text-chocolate/80 normal-case leading-relaxed">
                                             {t('depil.d18_20')}
@@ -420,7 +426,7 @@ const CalendarioBiodinamico = () => {
                 </section>
 
                 {/* 04 · Tratamientos faciales y corporales */}
-                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden november-section-reveal">
+                <section className="py-12 md:py-20 px-6 lg:px-20 bg-offwhite relative overflow-hidden december-section-reveal">
                     <div className="max-w-7xl mx-auto">
                         <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                             {/* Contenido Tratamientos (Izquierda en PC) */}
@@ -457,13 +463,23 @@ const CalendarioBiodinamico = () => {
                                 </div>
                             </div>
 
-                            {/* Imagen Tratamientos (Derecha en PC) */}
-                            <div className="w-full max-w-md mx-auto lg:max-w-none">
-                                <div className="double-bezel-wrapper aspect-[3/4] relative z-10">
+                            {/* Imágenes Tratamientos: Luna Ascendente y Luna Descendente (Derecha en PC) */}
+                            <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto lg:max-w-none">
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
                                     <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
                                         <img 
-                                            src="/images/calendario-cosmos-noviembre-completo-pilar-palomares.webp"
-                                            alt={t('treat.imgAlt')}
+                                            src="/images/calendario-cosmos-diciembre-luna-ascendente-pilar-palomares.webp"
+                                            alt={t('treat.imgAltAsc')}
+                                            className="w-full h-full object-cover"
+                                        />
+                                        <div className="absolute inset-0 bg-chocolate/5"></div>
+                                    </div>
+                                </div>
+                                <div className="double-bezel-wrapper aspect-[9/16] relative z-10">
+                                    <div className="w-full h-full double-bezel-inner overflow-hidden relative rounded-[2rem]">
+                                        <img 
+                                            src="/images/calendario-cosmos-diciembre-luna-descendente-pilar-palomares.webp"
+                                            alt={t('treat.imgAltDesc')}
                                             className="w-full h-full object-cover"
                                         />
                                         <div className="absolute inset-0 bg-chocolate/5"></div>
