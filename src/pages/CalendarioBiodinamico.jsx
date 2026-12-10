@@ -408,6 +408,12 @@ const CalendarioBiodinamico = () => {
                                 {/* Listado de Fechas */}
                                 <div className="space-y-6">
                                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 py-4 border-b border-chocolate/5 items-start">
+                                        <span className="text-sm font-bold text-accent-aqua font-sans min-w-[170px] shrink-0">{t('depil.labelDepil')}</span>
+                                        <p className="text-base text-chocolate/80 normal-case leading-relaxed">
+                                            {t('depil.dDepil')}
+                                        </p>
+                                    </div>
+                                    <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 py-4 border-b border-chocolate/5 items-start">
                                         <span className="text-sm font-bold text-accent-aqua font-sans min-w-[170px] shrink-0">{t('depil.labelAsc')}</span>
                                         <p className="text-base text-chocolate/80 normal-case leading-relaxed">
                                             {t('depil.dAsc')}

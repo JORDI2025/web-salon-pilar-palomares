@@ -58,14 +58,16 @@
     "title2": "Lebendigkeit"
   },
   "depil": {
-    "desc": "Die Haut reagiert sensibel auf jede Mondphase. Im Dezember bewahrt die Abstimmung von Detox-Pflege bei aufsteigendem Mond und regenerierenden Ritualen bei absteigendem Mond ihr natürliches Gleichgewicht.",
+    "desc": "Der absteigende Mond verlangsamt das Haarwachstum und hält die Haut länger glatt und geschmeidig. Zudem reagiert die Haut auf jede Mondphase für optimale Pflegeergebnisse.",
+    "labelDepil": "6.–7. & 24.–25. Dezember",
+    "dDepil": "Bewusste Epilation: besonders günstige Tage, um das Haarwachstum zu verzögern und die Haut glatt zu halten.",
     "labelAsc": "11.–23. Dez. · Aufsteigender Mond",
     "dAsc": "Am besten morgens: ideale Phase für Aufhellungs- und Detox-Behandlungen.",
     "label18_20": "1.–10. & 24.–31. Dez. · Absteigender Mond",
     "d18_20": "Am besten abends: optimal für Anti-Aging, Sensitiv, Drainage, Müde Beine und Straffung.",
-    "imgAlt": "Biodynamische Hautpflege im Dezember 2026",
-    "title1": "Bewusste",
-    "title2": "Hautpflege"
+    "imgAlt": "Hautpflege und Epilation im Dezember 2026",
+    "title1": "Hautpflege",
+    "title2": "& Epilation"
   },
   "treat": {
     "desc": "Haut und Körper profitieren stark von der Abstimmung auf kosmische Rhythmen im Dezember, sowohl in der aufsteigenden als auch in der absteigenden Mondphase.",

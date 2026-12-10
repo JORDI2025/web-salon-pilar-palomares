@@ -58,14 +58,16 @@
     "title2": "más vida"
   },
   "depil": {
-    "desc": "La piel responde con sensibilidad a cada fase de la luna. En diciembre, alternar los cuidados de luminosidad y detox en luna ascendente con los rituales regeneradores y la depilación en luna descendente ayuda a mantener la piel calmada, firme y equilibrada.",
+    "desc": "La luna descendente favorece los procesos de depilación, ayudando a que el crecimiento del vello sea más lento y espaciado, manteniendo la piel suave, protegida y saludable. Además, la piel responde a cada fase lunar para potenciar tus tratamientos.",
+    "labelDepil": "Del 6 al 7 y del 24 al 25",
+    "dDepil": "Depilación consciente: días especialmente favorables para retrasar el crecimiento del vello y mantener la piel suave.",
     "labelAsc": "Del 11 al 23 · Luna ascendente",
     "dAsc": "Mejor por la mañana: fase ideal para potenciar los tratamientos Iluminante y Detox.",
     "label18_20": "Del 1 al 10 y del 24 al 31 · Luna descendente",
     "d18_20": "Mejor por la tarde-noche: momento óptimo para Antiaging, Sensitivo, Drenante, Piernas Cansadas y Reafirmante.",
-    "imgAlt": "Cuidado de la piel biodinámico en Diciembre 2026",
-    "title1": "Cuidado",
-    "title2": "de la piel"
+    "imgAlt": "Cuidado de la piel y depilación biodinámica en Diciembre 2026",
+    "title1": "Piel y depilación",
+    "title2": "consciente"
   },
   "treat": {
     "desc": "La piel y el cuerpo se benefician enormemente al sincronizar los cuidados con los ciclos del cosmos. Sintoniza tus rituales de cabina según la luna ascendente o descendente de diciembre para potenciar la asimilación de activos y la firmeza de los tejidos.",

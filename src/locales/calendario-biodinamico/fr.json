@@ -58,14 +58,16 @@
     "title2": "de vie"
   },
   "depil": {
-    "desc": "La peau réagit avec sensibilité à chaque phase lunaire. En décembre, alterner soins éclat et détox en lune montante et rituels régénérants en lune descendante préserve l'équilibre cutané.",
+    "desc": "La lune descendante ralentit la repousse du poil et prolonge la douceur de la peau. De plus, l'épiderme réagit à chaque phase lunaire pour optimiser vos soins.",
+    "labelDepil": "Du 6 au 7 et du 24 au 25 déc.",
+    "dDepil": "Épilation consciente : jours particulièrement favorables pour retarder la repousse du poil et garder une peau douce.",
     "labelAsc": "Du 11 au 23 déc. · Lune montante",
     "dAsc": "De préférence le matin : phase idéale pour les soins Éclat et Détox.",
     "label18_20": "Du 1 au 10 et du 24 au 31 déc. · Lune descendante",
     "d18_20": "De préférence le soir : moment optimal pour Anti-âge, Peaux sensibles, Drainage, Jambes lourdes et Fermeté.",
-    "imgAlt": "Soin de la peau biodynamique en Décembre 2026",
-    "title1": "Soin conscient",
-    "title2": "de la peau"
+    "imgAlt": "Soin de la peau et épilation douce en Décembre 2026",
+    "title1": "Peau et épilation",
+    "title2": "consciente"
   },
   "treat": {
     "desc": "La peau et le corps s'épanouissent en accordant vos rituels de décembre aux phases montante et descendante de la lune.",

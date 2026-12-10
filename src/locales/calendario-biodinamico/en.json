@@ -58,14 +58,16 @@
     "title2": "more life"
   },
   "depil": {
-    "desc": "Skin responds sensitively to every lunar phase. In December, alternating brightening and detox care during the ascending moon with regenerating rituals during the descending moon keeps skin calm, firm, and balanced.",
+    "desc": "The descending moon favors hair removal, helping hair grow back slower and more spaced out while keeping skin smooth and calm. Skin also responds to each lunar phase to boost your treatments.",
+    "labelDepil": "Dec 6-7 & Dec 24-25",
+    "dDepil": "Conscious hair removal: especially favorable days to slow hair regrowth and keep skin smooth.",
     "labelAsc": "Dec 11 to 23 · Ascending moon",
     "dAsc": "Best in the morning: ideal phase to boost Brightening and Detox treatments.",
     "label18_20": "Dec 1-10 & Dec 24-31 · Descending moon",
     "d18_20": "Best in the evening: optimal window for Antiaging, Sensitive, Draining, Heavy Legs, and Firming care.",
-    "imgAlt": "Biodynamic skin care in December 2026",
-    "title1": "Conscious",
-    "title2": "skin care"
+    "imgAlt": "Skin care and biodynamic hair removal in December 2026",
+    "title1": "Conscious skin",
+    "title2": "& hair removal"
   },
   "treat": {
     "desc": "The skin and body benefit greatly when syncing treatments with cosmic cycles. Tune your cabin rituals to December's ascending and descending moon phases to enhance active ingredient uptake and tissue firmness.",
