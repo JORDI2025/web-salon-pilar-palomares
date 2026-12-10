@@ -90,6 +90,13 @@ $pdfName = "${mesNum}_CB_$($mes.ToUpper())-${año}_LOW.pdf"
 Copy-Item -Force $pdfSrc (Join-Path $repo "public\calendario-biodinamico-$mes-$año.pdf")
 Copy-Item -Force $pdfSrc (Join-Path $repo "public\$pdfName")
 Copy-Item -Force $pdfSrc (Join-Path $calDir $pdfName)
+
+# 3. Autolimpieza del mes anterior (mantener el repo ligero y sin duplicados)
+# Eliminar carpetas CALENDARIO [OTRO_MES]/, PDFs viejos en public/ y WebPs de meses pasados
+Get-ChildItem $repo -Directory -Filter "CALENDARIO *" | Where-Object { $_.Name -ne "CALENDARIO $($mes.ToUpper())" } | Remove-Item -Recurse -Force
+Get-ChildItem (Join-Path $repo "public") -Filter "*calendario-biodinamico-*.pdf" | Where-Object { $_.Name -ne "calendario-biodinamico-$mes-$año.pdf" } | Remove-Item -Force
+Get-ChildItem (Join-Path $repo "public") -Filter "*_CB_*.pdf" | Where-Object { $_.Name -ne $pdfName } | Remove-Item -Force
+Get-ChildItem (Join-Path $repo "public\images") -Filter "calendario-cosmos-*" | Where-Object { $_.Name -notlike "calendario-cosmos-$mes-*" } | Remove-Item -Force
 ```
 
 ---
